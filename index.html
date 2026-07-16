@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Call App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Left Buttons -->
+
+        <div class="left">
+
+            <button id="addBtn">
+                <i class="fa-solid fa-plus"></i>
+            </button>
+
+            <button id="upBtn">
+                <i class="fa-solid fa-arrow-up"></i>
+            </button>
+
+            <button id="downBtn">
+                <i class="fa-solid fa-arrow-down"></i>
+            </button>
+
+        </div>
+
+
+        <!-- Cards -->
+
+        <div class="cardBox">
+
+
+        </div>
+
+        <!-- Popup Form -->
+
+        <div class="popup">
+
+            <form class="form">
+
+                <h1>Add Call</h1>
+
+                <input class="inputText" required type="text" placeholder="Image URL">
+
+                <input class="inputText" required type="text" placeholder="Name">
+
+                <input class="inputText" required type="text" placeholder="Home Town">
+
+                <input class="inputText" required type="text" placeholder="Purpose">
+
+                <label>Category</label>
+                <label class="tag-checkbox">
+                    <input type="radio" name="category" value="Emergency" />
+                    <span>Emergency</span>
+                </label>
+                <label class="tag-checkbox">
+                    <input type="radio" name="category" value="Urgent" />
+                    <span>Urgent</span>
+                </label>
+                <label class="tag-checkbox">
+                    <input type="radio" name="category" value="Important" />
+                    <span>Important</span>
+                </label>
+                <label class="tag-checkbox">
+                    <input type="radio" name="category" value="Normal" />
+                    <span>Normal</span>
+                </label>
+
+                <button class="submit-btn">Create Note</button>
+
+                <button class="close">
+                    Close
+                </button>
+
+            </form>
+
+        </div>
+
+        <div class="loader" style="display:none;">
+            <div class="spinner"></div>
+            <p>Creating Card..</p>
+        </div>
+
+
+        <div class="loader" style="display:none;">
+            <div class="spinner"></div>
+        </div>
+
+</body>
+<script src="script.js"></script>
+
+</html>
